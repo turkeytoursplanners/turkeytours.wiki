@@ -21,4 +21,4 @@ Lookıng for a new dessert alternative? Are you tired from cheesecakes and brown
 ### **Value For Money**
 Turkey is one of the most affordable countries for traveling. In 2019 the US dollar fluctuates between 5.27 and 5.5 liras, and for this money, you can buy some tasty street food. Anyway, even delicious traditional Turkish food is also easy on the wallet: for only $5, you can have a tasty and massive portion.
 Immerse yourself into an adventurous **[Journey To Turkey](https://turkeytoursplanners.com/)**!
-**[Turkey Travel Planner](https://turkeytoursplanners.com/)**- Istanbul City Tours - **[Turkey Tours](https://turkeytoursplanners.com/)** - **[Turkey Travel](https://turkeytoursplanners.com)**
+**[Turkey Travel Planner](https://turkeytoursplanners.com/)**- **[Istanbul City Tours](https://turkeytoursplanners.com/turkey-tours/istanbul-tours/)** - **[Turkey Tours](https://turkeytoursplanners.com/)** - **[Turkey Travel](https://turkeytoursplanners.com)**
